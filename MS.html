@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio Website">
+    <meta name="keywords" content="Portfolio, HTML5, Accessibility, Web Developer">
+    <meta name="author" content="Your Name">
+
+    <title>My Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#0077cc;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            margin-top:10px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        main{
+            max-width:1000px;
+            margin:auto;
+            padding:20px;
+        }
+
+        section{
+            background:white;
+            margin:20px 0;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        img{
+            width:150px;
+            border-radius:50%;
+            display:block;
+            margin:10px auto;
+        }
+
+        form{
+            display:flex;
+            flex-direction:column;
+        }
+
+        label{
+            margin-top:10px;
+            font-weight:bold;
+        }
+
+        input, textarea{
+            padding:10px;
+            margin-top:5px;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+
+        button{
+            margin-top:15px;
+            padding:10px;
+            background:#0077cc;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#005fa3;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header role="banner">
+    <h1>My Portfolio</h1>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="https://via.placeholder.com/150"
+             alt="Profile Picture">
+        <p>
+            Hello! I am a web development student passionate about
+            creating accessible and semantic websites.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <article>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+                <li>Python</li>
+            </ul>
+        </article>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <article>
+            <h3>Portfolio Website</h3>
+            <p>A responsive personal portfolio built using HTML5 and CSS.</p>
+        </article>
+
+        <article>
+            <h3>Career Recommendation System</h3>
+            <p>A SQL-based project for recommending career paths.</p>
+        </article>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form aria-label="Contact Form">
+
+            <label for="name">Name</label>
+            <input type="text"
+                   id="name"
+                   name="name"
+                   required>
+
+            <label for="email">Email</label>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   required>
+
+            <label for="message">Message</label>
+            <textarea id="message"
+                      name="message"
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+    </section>
+
+</main>
+
+<footer role="contentinfo">
+    <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
